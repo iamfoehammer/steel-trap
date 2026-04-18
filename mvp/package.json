@@ -1,0 +1,15 @@
+{
+  "name": "steel-trap-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "chain.js",
+  "scripts": {
+    "start": "node chain.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@inquirer/prompts": "^8.4.1",
+    "dotenv": "^16.4.5"
+  }
+}

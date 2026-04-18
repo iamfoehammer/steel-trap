@@ -1,0 +1,22 @@
+# Environment / secrets
+.env
+*.env
+.env.*
+!.env.example
+
+# Data (transcripts, reviews, drafts contain private call data)
+mvp/data/
+
+# Dependencies
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json
